@@ -1,6 +1,6 @@
 ### Hi, I'm Amgad Sabry 👋
 
-IT generalist based in Egypt. I work across web development, mobile apps, databases, and systems and support.
+Software Engineer based in Egypt. I work across web development, mobile apps, databases, and systems and support.
 
 **Education**
 
